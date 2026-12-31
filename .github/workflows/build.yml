@@ -18,7 +18,7 @@ jobs:
     steps:
 
       - name: Fetch Sources
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: Default Settings
         id: run-action
